@@ -147,6 +147,8 @@ footer{text-align:center;padding:26px;color:var(--muted);font-size:.9rem}
   <h2>Let’s work together</h2>
   <p>I’m open to internships, freelance projects and full-time roles. Send me a message and I’ll reply soon.</p>
   <a class="btn main" id="mailLink" href="#">Email me</a>
+
+  <a id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn profile</a>
   <p style="margin:26px 0 0"><a id="ghLink" href="#" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:5px">GitHub profile</a></p>
 </section>
 <footer id="foot"></footer>
@@ -159,7 +161,7 @@ const CONFIG = {
   intro: "I build modern web applications with clean code, thoughtful design and scalable architecture.",
   github: "https://github.com/22kavyapatel",
   email: "patelkavya2247@gmail.com",
-  likedln: "https://www.linkedin.com/in/kavyapatel22",
+  linkedin: "https://www.linkedin.com/in/kavyapatel22",
 
   skills: [
     { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
@@ -185,6 +187,7 @@ document.getElementById("heroName2").textContent = CONFIG.name;
 document.getElementById("heroRole").textContent = CONFIG.role;
 document.getElementById("heroText").textContent = CONFIG.intro;
 document.getElementById("ghLink").href = CONFIG.github;
+document.getElementById("linkedinLink").href = CONFIG.linkedin;
 document.getElementById("mailLink").href = "mailto:" + CONFIG.email;
 document.getElementById("foot").textContent = "© " + new Date().getFullYear() + " " + CONFIG.name;
 
